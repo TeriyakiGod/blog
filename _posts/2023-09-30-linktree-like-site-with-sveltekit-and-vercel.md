@@ -135,4 +135,4 @@ Remember to keep your links up to date and customize the design to match your pe
 
 Now that you have control over your online presence, you're ready to make a lasting impression on your visitors. Enjoy your new self-hosted Linktree-like site!
 
-## [Check out my website!](https://kacperochnik.eu)
+## [Check out my website!](https://kacper.akdag-ochnik.eu)
